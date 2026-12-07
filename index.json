@@ -145,6 +145,34 @@
           "licensesUrl": "https://github.com/Yakigura/QvPalette/blob/main/LICENSE",
           "url": "https://github.com/Yakigura/QvPalette/releases/download/1.0.1/com.yakigura.qvpalette-1.0.1.zip",
           "zipSHA256": "1a8879094c7ea39a88e464b016ebd707ce842eab55fcc31260558306dcd0089e"
+        },
+        "1.0.2": {
+          "name": "com.yakigura.qvpalette",
+          "displayName": "QvPalette",
+          "version": "1.0.2",
+          "unity": "2022.3",
+          "description": "QvPen の非公式拡張。ペン 1 本で最大 4096 のインクを使用できるQvPen拡張ツール / Unofficial QvPen extension: use up to 4096 inks with one pen / QvPen 비공식 확장: 펜 1개로 최대 4096개의 잉크 사용",
+          "author": {
+            "name": "やきたてぐらふてぃ",
+            "url": "https://github.com/Yakigura"
+          },
+          "vpmDependencies": {
+            "com.vrchat.worlds": "^3.5.0",
+            "com.vrchat.base": "^3.5.0",
+            "net.ureishi.qvpen": ">=3.3.15 <3.4.0",
+            "com.yakigura.qvinkpreview": "^1.0.0"
+          },
+          "keywords": [
+            "VRChat",
+            "UdonSharp",
+            "QvPen",
+            "Palette"
+          ],
+          "documentationUrl": "https://github.com/Yakigura/QvPalette#readme",
+          "changelogUrl": "https://github.com/Yakigura/QvPalette/blob/main/CHANGELOG.md",
+          "licensesUrl": "https://github.com/Yakigura/QvPalette/blob/main/LICENSE",
+          "url": "https://github.com/Yakigura/QvPalette/releases/download/1.0.2/com.yakigura.qvpalette-1.0.2.zip",
+          "zipSHA256": "1de3f525c64a0cea078f297d1502d15d69c20c833db998f15885e145428f7749"
         }
       }
     },
